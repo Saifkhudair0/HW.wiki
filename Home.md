@@ -24,6 +24,7 @@ Then proceed to logging in.<br><br>
 1. Navigate to your course through here</p>
 <img src="https://github.com/Saifkhudair0/HW/blob/main/Capture3.PNG">
 <p>
-2. 
+2. Choose the assignment you want to submit</p>
+<img src="https://github.com/Saifkhudair0/HW/blob/main/Capture4.PNG">
 </div>
 
