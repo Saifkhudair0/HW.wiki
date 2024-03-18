@@ -5,13 +5,16 @@
 4. [How to edit your submission?]
 
 ## What is Applied Science University Edugate?
-Edugate is an e-learning platform a new method of teaching distant audiences designed for educational purposes designed for ASU.
+<div>
+Edugate is an e-learning platform a new method of teaching distant audiences designed for educational purposes designed for ASU.<br><br>
+</div>
+<img src="https://github.com/Saifkhudair0/HW/blob/main/Capture2.PNG">
 
 ## How to Login?
 <div>
 <p>1. First enter your student ID.</p>
 <p>2. Second enter your password. </p>
-Then proceed to logging in.
+Then proceed to logging in.<br><br>
 </div>
 <img src="https://github.com/Saifkhudair0/HW/blob/main/Capture1.PNG">
 
