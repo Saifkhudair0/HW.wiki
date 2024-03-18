@@ -8,4 +8,5 @@
 Edugate is an e-learning platform a new method of teaching distant audiences designed for educational purposes designed for ASU.
 
 ## How to Login?
-
+1
+<img src="https://github.com/Saifkhudair0/HW/blob/main/Capture1.PNG">
