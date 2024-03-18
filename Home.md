@@ -1,5 +1,11 @@
-# Table of Contents
-1. 
+# Table of Content
+1. [What is Edugate?](#What-is-Applied-Science-University-Edugate)
+2. [How to Login?](#How-to-Login)
+3. [How to submit your HomeWork?]
+4. [How to edit your submission?]
 
 ## What is Applied Science University Edugate?
-Edugate is an e-learning 
+Edugate is an e-learning platform a new method of teaching distant audiences designed for educational purposes designed for ASU.
+
+## How to Login?
+
