@@ -28,6 +28,6 @@ Then proceed to logging in.<br><br>
 <img src="https://github.com/Saifkhudair0/HW/blob/main/Capture4.PNG">
 <p>
 3. Click on Add submission or Edit submission. Make sure you're not exceeding the Due date or else the submission might not work.</p>
-<img src="">
+<img src="https://github.com/Saifkhudair0/HW/blob/main/Capture5.PNG">
 </div>
 
