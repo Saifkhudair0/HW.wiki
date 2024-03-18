@@ -19,3 +19,5 @@ Then proceed to logging in.<br><br>
 <img src="https://github.com/Saifkhudair0/HW/blob/main/Capture1.PNG">
 
 ## How to submit your HomeWork?
+1.Navigate to your course through here
+
