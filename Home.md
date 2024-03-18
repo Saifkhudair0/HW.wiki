@@ -26,5 +26,8 @@ Then proceed to logging in.<br><br>
 <p>
 2. Choose the assignment you want to submit</p>
 <img src="https://github.com/Saifkhudair0/HW/blob/main/Capture4.PNG">
+<p>
+3. Click on Add submission or Edit submission. Make sure you're not exceeding the Due date or else the submission might not work.</p>
+<img src="">
 </div>
 
